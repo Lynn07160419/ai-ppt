@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 制作与讲稿"
+  short_description: "从大纲到可编辑演示，按讲述顺序组织案例，润色讲稿并逐页自查"
+  default_prompt: "用 $ai-ppt 按我的材料和当前要求处理演示文稿，保留确认过的内容，检查讲述顺序、文字、排版与配套讲稿。"
