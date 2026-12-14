@@ -61,6 +61,7 @@ python3 scripts/check_pptx.py "更新备注后.pptx" --notes-only "原稿.pptx"
 - [网页形式的互动汇报](skills/ai-ppt/references/web-deck.md)
 - [长材料压缩与事实核对](skills/ai-ppt/references/content-check.md)
 - [批注处理、版式自查和版本同步](skills/ai-ppt/references/revision.md)
+- [制作、渲染和预览的通用做法](skills/ai-ppt/references/tools.md)
 - [课堂教学与讨论活动](skills/ai-ppt/references/classroom.md)
 - [可选的量化评测方法](skills/ai-ppt/references/quality-checks.md)
 
